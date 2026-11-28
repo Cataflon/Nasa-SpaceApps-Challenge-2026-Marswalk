@@ -9,6 +9,15 @@ Marswalk Copilot is an application for an astronaut on a surface walk (EVA) on M
 1. **A hyperlocal map** of 10 × 10 km, built from data from several NASA missions (MRO, Mars Odyssey, Mars 2020, MSL). The astronaut plans the EVA on it: science targets, route, oxygen, return time and point of no return.
 2. **A live copilot** that follows the EVA minute by minute. It scans the surroundings, predicts where hazards will be (dust storms, dust devils, marsquakes, radiation), replans the route and decides: continue, detour, wait or turn back. A local LLM explains each decision to the astronaut.
 
+**Team**
+
+| Member | Role | Main areas |
+|---|---|---|
+| [Cătălin Frențiu](https://github.com/Cataflon) | Data & presentation | NASA data pipeline, map layers, scenario calibration, sources, slides, video |
+| [Andrei Popa](https://github.com/andreiul23) | Algorithms | cost map, A* routing, reverse Dijkstra / point of no return, CP-SAT stop ordering, hazards, budget, validator, replanning, benchmark |
+| [Cristian Josan](https://github.com/PuiuXXL) | Backend & LLM | FastAPI REST + WebSocket API, live simulation engine, environment scanning, Ollama integration and prompts, integration |
+| [Șerban Ștefănescu](https://github.com/serbannnn) | Frontend | React + three.js 3D map, planning, simulation views, tracker, EVA watch, sensors, desktop app |
+
 > **Language:** the application (interface, API messages, LLM explanations) is in English for the international jury. The team's internal notes (role files, `docs/roles/`) are in Romanian.
 
 ---
@@ -383,12 +392,12 @@ The backend stays a separate process, set through `BACKEND_URL`. Details: [front
 
 ## 12. Team and documentation
 
-| Role | Folders | Responsibilities |
-|---|---|---|
-| **1. Data & presentation** | `pipeline/`, `data/`, `docs/` | NASA data, layers, scenario calibration, sources, slides, video |
-| **2. Algorithms** | `backend/app/core/` | cost map, routing, hazards, budget, validator, replanning, benchmark |
-| **3. Backend & LLM** | `backend/app/api/`, `live/`, `llm/` | API, WebSocket, live engine, scanning, Ollama, prompts, integration |
-| **4. Frontend** | `frontend/` | 3D map, planning, simulation, tracker, watch, sensors, desktop app |
+| Role | Member | Folders | Responsibilities |
+|---|---|---|---|
+| **1. Data & presentation** | [Cătălin Frențiu](https://github.com/Cataflon) | `pipeline/`, `data/`, `docs/` | NASA data, layers, scenario calibration, sources, slides, video |
+| **2. Algorithms** | [Andrei Popa](https://github.com/andreiul23) | `backend/app/core/` | cost map, routing, hazards, budget, validator, replanning, benchmark |
+| **3. Backend & LLM** | [Cristian Josan](https://github.com/PuiuXXL) | `backend/app/api/`, `live/`, `llm/` | API, WebSocket, live engine, scanning, Ollama, prompts, integration |
+| **4. Frontend** | [Șerban Ștefănescu](https://github.com/serbannnn) | `frontend/` | 3D map, planning, simulation, tracker, watch, sensors, desktop app |
 
 | Document | Contents |
 |---|---|
